@@ -1,0 +1,7 @@
+composition,n,proportion_Moderate challenges,proportion_Broadly affected,proportion_Social/behavioral,proportion_Mixed ASD with DD,fraction_female_protective,median_log2fe_female_vs_male
+Observed,1712,0.3443243243243243,0.09256756756756757,0.25364864864864867,0.30945945945945946,0.467,0.7734634672984169
+Moderate-challenges-heavy,1712,0.7,0.1,0.1,0.1,0.783,1.1340829827205234
+Non-DD-heavy,1712,0.4,0.1,0.4,0.1,0.666,1.0089286027109425
+Uniform,1712,0.25,0.25,0.25,0.25,0.461,0.7664263715889197
+DD-heavy,1712,0.1,0.4,0.1,0.4,0.304,0.6102057637636337
+Mixed-ASD-with-DD-heavy,1712,0.1,0.1,0.1,0.7,0.14,0.46859006615734905

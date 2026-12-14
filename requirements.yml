@@ -1,0 +1,22 @@
+# Conda environment for every Python step of this repository.
+# Versions are those of the environment the published figures were produced in.
+#   conda env create -f requirements.yml
+#   conda activate asd-sex-differences
+# Hail, needed only for the one-time gnomAD export, is installed separately (see README).
+name: asd-sex-differences
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11.9
+  - numpy=1.26.4
+  - joblib=1.4.2
+  - matplotlib=3.9.2
+  - scikit-learn=1.4.2
+  - seaborn=0.13.2
+  - statsmodels=0.14.0
+  - pip=24.0
+  - pip:
+      - duckdb==1.5.4
+      - pandas==1.5.3
+      - scipy==1.11.4
+      - stepmix==1.2.5

@@ -1,0 +1,144 @@
+class,observed,expected,enrichment,pValue,gene_set,subtype,sex,n,q,fdr_family,test,log2_rate_ratio_female_vs_male
+mis,335.0,339.8504062972,0.986,0.611,All Genes,0,Female,540.0,0.6935675675675675,figure,enrichment,
+lof,57.0,47.1841755996,1.21,0.0904,All Genes,0,Female,540.0,0.13322105263157893,figure,enrichment,
+mis,20.0,10.3184391691,1.94,0.00483,ASC,0,Female,540.0,0.01325032258064516,figure,enrichment,
+lof,14.0,1.234094819,11.3,6.91e-11,ASC,0,Female,540.0,1.9348e-09,figure,enrichment,
+mis,15.0,10.9226213325,1.37,0.14,chrX,0,Female,540.0,,,enrichment,
+lof,3.0,1.5605701718,1.92,0.207,chrX,0,Female,540.0,,,enrichment,
+mis,107.0,91.0646756707,1.17,0.0557,LoF-Intolerant,0,Female,540.0,0.08997692307692308,figure,enrichment,
+lof,30.0,13.2221929079,2.27,5.1e-05,LoF-Intolerant,0,Female,540.0,0.0003295384615384615,figure,enrichment,
+mis,58.0,41.8471571756,1.39,0.0104,SFARI,0,Female,540.0,0.024959999999999996,figure,enrichment,
+lof,23.0,5.745117194,4.0,4.72e-08,SFARI,0,Female,540.0,7.9296e-07,figure,enrichment,
+mis,123.0,103.2138270977,1.19,0.0315,All Genes,1,Female,164.0,0.056297872340425534,figure,enrichment,
+lof,15.0,14.3300088858,1.05,0.464,All Genes,1,Female,164.0,0.5731764705882353,figure,enrichment,
+mis,8.0,3.1337481921,2.55,0.0151,ASC,1,Female,164.0,0.03385813987440037,figure,enrichment,
+lof,5.0,0.3747991672,13.3,4.52e-05,ASC,1,Female,164.0,0.00031850000000000004,figure,enrichment,
+mis,6.0,3.3172405528,1.81,0.119,chrX,1,Female,164.0,,,enrichment,
+mis,38.0,27.6566792778,1.37,0.0356,LoF-Intolerant,1,Female,164.0,0.059808,figure,enrichment,
+lof,9.0,4.0156289572,2.24,0.0218,LoF-Intolerant,1,Female,164.0,0.0436,figure,enrichment,
+mis,25.0,12.7091366237,1.97,0.00149,SFARI,1,Female,164.0,0.00616,figure,enrichment,
+lof,9.0,1.74481337,5.16,8.71e-05,SFARI,1,Female,164.0,0.0005226,figure,enrichment,
+mis,310.0,316.5643599398,0.979,0.651,All Genes,2,Female,503.0,0.72912,figure,enrichment,
+lof,55.0,43.95118579,1.25,0.0597,All Genes,2,Female,503.0,0.09461886792452831,figure,enrichment,
+mis,20.0,9.6114350038,2.08,0.00224,ASC,2,Female,503.0,0.0073338461538461535,figure,enrichment,
+lof,7.0,1.1495364702,6.09,0.000194,ASC,2,Female,503.0,0.0009585882352941176,figure,enrichment,
+mis,14.0,10.1742195004,1.38,0.149,chrX,2,Female,503.0,,,enrichment,
+lof,2.0,1.4536422156,1.38,0.427,chrX,2,Female,503.0,,,enrichment,
+mis,105.0,84.8250590044,1.24,0.0188,LoF-Intolerant,2,Female,503.0,0.03892682926829268,figure,enrichment,
+lof,20.0,12.3162278383,1.62,0.0269,LoF-Intolerant,2,Female,503.0,0.05135454545454545,figure,enrichment,
+mis,48.0,38.9798519617,1.23,0.0893,SFARI,2,Female,503.0,0.13322105263157893,figure,enrichment,
+lof,17.0,5.3514702751,3.18,4.55e-05,SFARI,2,Female,503.0,0.00031850000000000004,figure,enrichment,
+mis,313.0,304.6066604589,1.03,0.323,All Genes,3,Female,484.0,0.4239375,figure,enrichment,
+lof,45.0,42.2910018337,1.06,0.359,All Genes,3,Female,484.0,0.4639384615384615,figure,enrichment,
+mis,19.0,9.2483788108,2.05,0.00324,ASC,3,Female,484.0,0.010079999999999999,figure,enrichment,
+lof,13.0,1.1061146155,11.8,2.14e-10,ASC,3,Female,484.0,4.494e-09,figure,enrichment,
+mis,15.0,9.7899050461,1.53,0.073,chrX,3,Female,484.0,,,enrichment,
+lof,1.0,1.3987332651,0.715,0.753,chrX,3,Female,484.0,,,enrichment,
+mis,107.0,81.6209315271,1.31,0.00406,LoF-Intolerant,3,Female,484.0,0.012180000000000002,figure,enrichment,
+lof,20.0,11.8510025322,1.69,0.019,LoF-Intolerant,3,Female,484.0,0.03892682926829268,figure,enrichment,
+mis,62.0,37.507451987,1.65,0.000154,SFARI,3,Female,484.0,0.0008085000000000001,figure,enrichment,
+lof,14.0,5.1493272628,2.72,0.00092,SFARI,3,Female,484.0,0.004067368421052632,figure,enrichment,
+mis,1152.0,1232.4957395757,0.935,0.99,All Genes,0,Male,2008.0,1.0,figure,enrichment,
+lof,160.0,171.0479510911,0.935,0.811,All Genes,0,Male,2008.0,0.8733846153846154,figure,enrichment,
+mis,58.0,38.3693071325,1.51,0.00187,ASC,0,Male,2008.0,0.006829565217391303,figure,enrichment,
+lof,19.0,4.5890044379,4.14,4.04e-07,ASC,0,Male,2008.0,4.848000000000001e-06,figure,enrichment,
+mis,6.0,10.6047921518,0.566,0.953,chrX,0,Male,2008.0,,,enrichment,
+lof,2.0,1.570897747,1.27,0.466,chrX,0,Male,2008.0,,,enrichment,
+mis,346.0,323.0481200938,1.07,0.107,LoF-Intolerant,0,Male,2008.0,0.15233898305084748,figure,enrichment,
+lof,60.0,46.6800263753,1.29,0.0342,LoF-Intolerant,0,Male,2008.0,0.059808,figure,enrichment,
+mis,185.0,148.7462794472,1.24,0.00227,SFARI,0,Male,2008.0,0.0073338461538461535,figure,enrichment,
+lof,42.0,20.4142151002,2.06,1.89e-05,SFARI,0,Male,2008.0,0.00015876,figure,enrichment,
+mis,306.0,319.7859961748,0.957,0.787,All Genes,1,Male,521.0,0.8585454545454546,figure,enrichment,
+lof,48.0,44.3804693817,1.08,0.313,All Genes,1,Male,521.0,0.41733333333333333,figure,enrichment,
+mis,17.0,9.9553829761,1.71,0.0261,ASC,1,Male,521.0,0.050986046511627914,figure,enrichment,
+lof,11.0,1.1906729642,9.24,5.76e-08,ASC,1,Male,521.0,8.064e-07,figure,enrichment,
+mis,3.0,2.7515421868,1.09,0.519,chrX,1,Male,521.0,,,enrichment,
+mis,97.0,83.8187602434,1.16,0.0853,LoF-Intolerant,1,Male,521.0,0.13027636363636363,figure,enrichment,
+lof,24.0,12.1117000705,1.98,0.00166,LoF-Intolerant,1,Male,521.0,0.006338181818181818,figure,enrichment,
+mis,58.0,38.5940296773,1.5,0.00212,SFARI,1,Male,521.0,0.0073338461538461535,figure,enrichment,
+lof,18.0,5.2967161689,3.4,1.16e-05,SFARI,1,Male,521.0,0.00010826666666666668,figure,enrichment,
+mis,807.0,843.3511684148,0.957,0.898,All Genes,2,Male,1374.0,0.9548354430379747,figure,enrichment,
+lof,90.0,117.0417752984,0.769,0.996,All Genes,2,Male,1374.0,1.0,figure,enrichment,
+mis,41.0,26.2546952192,1.56,0.00462,ASC,2,Male,1374.0,0.01325032258064516,figure,enrichment,
+lof,10.0,3.140085706,3.18,0.00154,ASC,2,Male,1374.0,0.00616,figure,enrichment,
+mis,4.0,7.2564663429,0.551,0.931,chrX,2,Male,1374.0,,,enrichment,
+mis,218.0,221.0498590681,0.986,0.59,LoF-Intolerant,2,Male,1374.0,0.678904109589041,figure,enrichment,
+lof,31.0,31.94141247,0.971,0.59,LoF-Intolerant,2,Male,1374.0,0.678904109589041,figure,enrichment,
+mis,111.0,101.7815677094,1.09,0.193,SFARI,2,Male,1374.0,0.26148387096774195,figure,enrichment,
+lof,24.0,13.9686910098,1.72,0.0091,SFARI,2,Male,1374.0,0.02248235294117647,figure,enrichment,
+mis,1113.0,1107.8958216803,1.0,0.443,All Genes,3,Male,1805.0,0.5554029850746268,figure,enrichment,
+lof,169.0,153.7557528483,1.1,0.118,All Genes,3,Male,1805.0,0.16519999999999999,figure,enrichment,
+mis,55.0,34.4903383338,1.59,0.000776,ASC,3,Male,1805.0,0.0036213333333333336,figure,enrichment,
+lof,40.0,4.1250762004,9.7,9.120000000000001e-26,ASC,3,Male,1805.0,7.6608e-24,figure,enrichment,
+mis,9.0,9.5326941405,0.944,0.612,chrX,3,Male,1805.0,,,enrichment,
+mis,355.0,290.389370901,1.22,0.000134,LoF-Intolerant,3,Male,1805.0,0.0007504,figure,enrichment,
+lof,74.0,41.9608802826,1.76,4.96e-06,LoF-Intolerant,3,Male,1805.0,5.208e-05,figure,enrichment,
+mis,165.0,133.7086824712,1.23,0.00489,SFARI,3,Male,1805.0,0.01325032258064516,figure,enrichment,
+lof,61.0,18.3504274182,3.32,3.62e-15,SFARI,3,Male,1805.0,1.5204e-13,figure,enrichment,
+mis,1081.0,1064.2352537935,1.02,0.308,All Genes,all,Female,1691.0,,,enrichment,
+lof,172.0,147.756372109,1.16,0.0276,All Genes,all,Female,1691.0,,,enrichment,
+mis,67.0,32.3120011758,2.07,6.42e-08,ASC,all,Female,1691.0,,,enrichment,
+lof,39.0,3.8645450719,10.1,8.97e-26,ASC,all,Female,1691.0,,,enrichment,
+mis,50.0,34.2039864318,1.46,0.00663,chrX,all,Female,1691.0,,,enrichment,
+lof,6.0,4.8868965935,1.23,0.364,chrX,all,Female,1691.0,,,enrichment,
+mis,357.0,285.16734548,1.25,2.31e-05,LoF-Intolerant,all,Female,1691.0,,,enrichment,
+lof,79.0,41.4050522356,1.91,1.33e-07,LoF-Intolerant,all,Female,1691.0,,,enrichment,
+mis,193.0,131.043597748,1.47,2.48e-07,SFARI,all,Female,1691.0,,,enrichment,
+lof,63.0,17.9907281019,3.5,1.26e-16,SFARI,all,Female,1691.0,,,enrichment,
+mis,3378.0,3503.5287258456,0.964,0.984,All Genes,all,Male,5708.0,,,enrichment,
+lof,467.0,486.2259486194,0.96,0.814,All Genes,all,Male,5708.0,,,enrichment,
+mis,171.0,109.0697236616,1.57,2.6e-08,ASC,all,Male,5708.0,,,enrichment,
+lof,80.0,13.0448393085,6.13,6.18e-36,ASC,all,Male,5708.0,,,enrichment,
+mis,22.0,30.1454948221,0.73,0.948,chrX,all,Male,5708.0,,,enrichment,
+lof,2.0,4.4654802489,0.448,0.937,chrX,all,Male,5708.0,,,enrichment,
+mis,1016.0,918.3061103063,1.11,0.000793,LoF-Intolerant,all,Male,5708.0,,,enrichment,
+lof,189.0,132.6940191983,1.42,2.47e-06,LoF-Intolerant,all,Male,5708.0,,,enrichment,
+mis,519.0,422.8305593051,1.23,3.4e-06,SFARI,all,Male,5708.0,,,enrichment,
+lof,145.0,58.0300496971,2.5,6.93e-22,SFARI,all,Male,5708.0,,,enrichment,
+mis,,,,0.395014278514267,All Genes,0,,,,,female vs male,0.0767031907888694
+lof,,,,0.0992587302998935,All Genes,0,,,0.14375402319294922,figure,female vs male,0.368987740333867
+mis,,,,0.333059518549621,ASC,0,,,,,female vs male,0.358675056659536
+lof,,,,0.0052256911586085,ASC,0,,,0.013301759312821636,figure,female vs male,1.45415536546389
+mis,,,,0.0790307657060068,chrX,0,,,,,female vs male,1.2793253081302
+lof,,,,0.686476195975669,chrX,0,,,,,female vs male,0.5944785461873
+mis,,,,0.395226270371212,LoF-Intolerant,0,,,,,female vs male,0.133624397555102
+lof,,,,0.014988861059808,LoF-Intolerant,0,,,0.03385813987440037,figure,female vs male,0.819843907753437
+mis,,,,0.485426560523484,SFARI,0,,,,,female vs male,0.156251593844909
+lof,,,,0.0153481324160909,SFARI,0,,,0.03385813987440037,figure,female vs male,0.960410404517043
+mis,,,,0.042904661197198,All Genes,1,,,,,female vs male,0.316597170292805
+lof,,,,1.0,All Genes,1,,,1.0,figure,female vs male,-0.0471864832953729
+mis,,,,0.350614490226307,ASC,1,,,,,female vs male,0.580124716406816
+lof,,,,0.556836771343023,ASC,1,,,0.6682041256116276,figure,female vs male,0.530084034040522
+mis,,,,0.524697180238547,chrX,1,,,,,female vs male,0.730256814019537
+mis,,,,0.370372123837287,LoF-Intolerant,1,,,,,female vs male,0.247659910804909
+lof,,,,0.692226085020991,LoF-Intolerant,1,,,0.7650919887074111,figure,female vs male,0.177666009242073
+mis,,,,0.254275672336745,SFARI,1,,,,,female vs male,0.388386854641875
+lof,,,,0.370725954687428,SFARI,1,,,0.47183303323854475,figure,female vs male,0.602025472016584
+mis,,,,0.736997197832682,All Genes,2,,,,,female vs male,0.033334190995053
+lof,,,,0.0050942943781805,All Genes,2,,,0.013301759312821636,figure,female vs male,0.702556180364129
+mis,,,,0.311520449800548,ASC,2,,,,,female vs male,0.414127789285828
+lof,,,,0.179892724433911,ASC,2,,,0.24772112872866434,figure,female vs male,0.935178526240542
+mis,,,,0.149247181670168,chrX,2,,,,,female vs male,1.31977587741837
+mis,,,,0.0620236855400765,LoF-Intolerant,2,,,,,female vs male,0.327870573791626
+lof,,,,0.0844711228296174,LoF-Intolerant,2,,,0.13027636363636363,figure,female vs male,0.742599434366955
+mis,,,,0.479064608473693,SFARI,2,,,,,female vs male,0.175222435718092
+lof,,,,0.0552618109917415,SFARI,2,,,0.08997692307692308,figure,female vs male,0.886689953894769
+mis,,,,0.723251452632573,All Genes,3,,,,,female vs male,0.0325838040769814
+lof,,,,0.933764752011151,All Genes,3,,,0.9804529896117086,figure,female vs male,-0.0468085912957232
+mis,,,,0.321785119443772,ASC,3,,,,,female vs male,0.3654876844245
+lof,,,,0.505075927911146,ASC,3,,,0.6148750426744386,figure,female vs male,0.277431507765303
+mis,,,,0.308491308271992,chrX,3,,,,,female vs male,0.698554735028282
+mis,,,,0.536310506342312,LoF-Intolerant,3,,,,,female vs male,0.100769338399033
+lof,,,,1.0,LoF-Intolerant,3,,,1.0,figure,female vs male,-0.0634894353793689
+mis,,,,0.0539129822540606,SFARI,3,,,,,female vs male,0.421718082975305
+lof,,,,0.577642724931092,SFARI,3,,,0.678904109589041,figure,female vs male,-0.290024616679314
+mis,,,,0.136788392239114,All Genes,all,,,,,female vs male,0.0751888199853125
+lof,,,,0.0351175902415744,All Genes,all,,,0.059808,figure,female vs male,0.277392554215553
+mis,,,,0.0537947009335534,ASC,all,,,,,female vs male,0.403345350639995
+lof,,,,0.0157198506559716,ASC,all,,,0.03385813987440037,figure,female vs male,0.718582799058214
+mis,,,,0.0062770125031518,chrX,all,,,,,female vs male,1.00220250255999
+lof,,,,0.293053062182387,chrX,all,,,,,female vs male,1.45485926435251
+mis,,,,0.0455865256515134,LoF-Intolerant,all,,,,,female vs male,0.178261934212737
+lof,,,,0.031305698178107,LoF-Intolerant,all,,,0.056297872340425534,figure,female vs male,0.421762949877417
+mis,,,,0.0341885590067981,SFARI,all,,,,,female vs male,0.262899086310126
+lof,,,,0.0275385163075789,SFARI,all,,,0.051405230440813944,figure,female vs male,0.486917422891729
